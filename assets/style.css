@@ -76,6 +76,7 @@ footer{color:var(--soft);font-size:14px;padding:24px 0 40px;border-top:1.5px sol
 .ho-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .ho-list a{text-decoration:none;font-size:14px;font-weight:600;color:#FAF7F2;border:1.5px solid #6A625A;border-radius:8px;padding:6px 12px}
 .ho-list a:hover{border-color:var(--acc)}
+.btn.zip{margin-top:12px}
 .ho-list a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;background:var(--acc);color:var(--ink);border-radius:10px;padding:10px 16px}
 .btn.ghost{background:transparent;color:#FAF7F2;border:1.5px solid #6A625A}
