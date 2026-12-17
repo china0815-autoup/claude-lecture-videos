@@ -72,6 +72,11 @@ footer{color:var(--soft);font-size:14px;padding:24px 0 40px;border-top:1.5px sol
 .slides{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--ink);color:#FAF7F2;border-radius:16px;padding:18px 22px;margin:-16px 0 32px}
 .slides p{margin:4px 0 0;color:#D9D0C4;font-size:15px}
 .sl-act{display:flex;gap:10px;flex-wrap:wrap}
+.ho{flex-basis:100%;border-top:1px solid #3A342F;padding-top:14px}
+.ho-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.ho-list a{text-decoration:none;font-size:14px;font-weight:600;color:#FAF7F2;border:1.5px solid #6A625A;border-radius:8px;padding:6px 12px}
+.ho-list a:hover{border-color:var(--acc)}
+.ho-list a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;background:var(--acc);color:var(--ink);border-radius:10px;padding:10px 16px}
 .btn.ghost{background:transparent;color:#FAF7F2;border:1.5px solid #6A625A}
 .btn:focus-visible,.meta a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
