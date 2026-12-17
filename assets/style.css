@@ -69,6 +69,13 @@ footer{color:var(--soft);font-size:14px;padding:24px 0 40px;border-top:1.5px sol
 .card .len{margin-top:10px;font-size:13px;color:var(--soft)}
 .howto{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:40px}
 .howto ol{margin:8px 0 0;padding-left:22px}
+.slides{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--ink);color:#FAF7F2;border-radius:16px;padding:18px 22px;margin:-16px 0 32px}
+.slides p{margin:4px 0 0;color:#D9D0C4;font-size:15px}
+.sl-act{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;background:var(--acc);color:var(--ink);border-radius:10px;padding:10px 16px}
+.btn.ghost{background:transparent;color:#FAF7F2;border:1.5px solid #6A625A}
+.btn:focus-visible,.meta a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.meta a{color:var(--ink);text-decoration-color:var(--c);text-underline-offset:3px}
 @media (max-width:980px){
   .stage{grid-template-columns:1fr}
   .chapters{max-height:320px}
